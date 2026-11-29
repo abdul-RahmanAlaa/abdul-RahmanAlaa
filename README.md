@@ -1,11 +1,18 @@
-# Hi, I'm Abdulrahman Alaa 👋
+### Hi, I'm Abdulrahman Alaa 👋
 
-Front-end developer with 3+ years of experience building production web applications in **Vue 3, React and TypeScript**.
+**Front-End Engineer** with **3+ years of experience** specializing in **Vue 3, React, Next.js, and TypeScript**, building scalable, accessible SaaS and enterprise platforms (including complex multi-step form architectures and RTL/LTR internationalization).
 
-- 🏛️ Architected 140+ operational forms for a Saudi government platform (Royal Commission for AlUla)
-- 🧾 Built an Egyptian tax-compliance SaaS (e-invoicing, VAT) serving 1,400+ businesses - Vue 3 PWA, full RTL Arabic
-- 🌍 I specialize in internationalization: RTL/LTR interfaces for Arabic and English products
-- 📫 abdoalaaabdo17@gmail.com · [LinkedIn](https://linkedin.com/in/abdulrahaman-alaa)
+#### 🔧 Tech Stack
+- **Frameworks & Languages:** Vue 3, React, Next.js, TypeScript, JavaScript (ES6+), HTML5, CSS3, SCSS
+- **State, Forms & UI:** Pinia, Redux Toolkit, TanStack Query, TanStack Table, Vee-Validate, Zod, Tailwind CSS, shadcn/ui, shadcn-vue, i18next / Vue I18n
+- **Tools & Platforms:** Vite, Git, GitHub, Supabase, Electron, PWA, Figma
 
-### Tech I work with
-Vue 3 · React · TypeScript · Pinia · Redux · Next.js · Tailwind CSS · Vite · Supabase · Git
+#### 🚀 Featured Work
+- **RCU Internal Portal** — Modular architecture for 140+ operational enterprise forms (Vue 3, TypeScript, Pinia, shadcn-vue, TanStack Vue Table).
+- **eDariba (Ensoulify)** — Egyptian tax-compliance SaaS PWA serving 1,400+ businesses with full Arabic RTL support.
+- **[Electro Pi](https://github.com/abdul-RahmanAlaa/electro_pi)** — Product catalog web app with Next.js, TypeScript, Redux, React Query & shadcn/ui ([Live Demo](https://electro-pi-sooty.vercel.app)).
+- **[ShiftTracker](https://github.com/abdul-RahmanAlaa/shiftTracker)** — Offline Windows desktop app (TypeScript, Arabic RTL, E2E tested) for transport shifts & accounts.
+
+#### 📫 Connect
+- [LinkedIn](https://www.linkedin.com/in/abdulrahaman-alaa/)
+- [X (Twitter)](https://x.com/Abdoalaaabdo17)
